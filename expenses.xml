@@ -1,0 +1,3 @@
+<?xml version="1.0"?>
+<expenses>
+<record><price>2000</price><type>Transport</type><details>gku</details><time>15-04-2026 16:10</time></record><record><price>4000</price><type>Transport</type><details>fyud</details><time>15-04-2026 16:10</time></record><record><price>4000</price><type>Bills</type><details>fyud</details><time>15-04-2026 16:11</time></record></expenses>

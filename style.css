@@ -1,0 +1,75 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: white;
+}
+
+h1 {
+    color: #333;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+input, select {
+    width: 200px;
+    padding: 8px;
+    margin: 8px;
+}
+
+button {
+    background: lightskyblue;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px gray;
+}body {
+    font-family: Arial;
+    text-align: center;
+    background: white;
+}
+
+h1 {
+    color: lightslategray;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px gray;
+}
+
+input, select {
+    width: 220px;
+    padding: 8px;
+    margin: 8px;
+}
+
+button {
+    background: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px gray;
+}
